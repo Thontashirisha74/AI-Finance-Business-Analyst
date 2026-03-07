@@ -5,13 +5,13 @@ import yfinance as yf
 import traceback
 
 # ----- Import Project Modules -----
-from core.metrics import FinanceMetrics
-from core.portfolio import PortfolioAnalyzer
-from core.risk import RiskAnalyzer
-from models.forecast import FinanceForecaster
-from models.anomaly import AnomalyDetector
-from intelligence.advisor import BusinessAdvisor
-from llm.llm_engine import LLMEngine
+from metrics import FinanceMetrics
+from portfolio import PortfolioAnalyzer
+from risk import RiskAnalyzer
+from forecast import FinanceForecaster
+from anomaly import AnomalyDetector
+from advisor import BusinessAdvisor
+from llm_engine import LLMEngine
 
 
 # ============================================================
